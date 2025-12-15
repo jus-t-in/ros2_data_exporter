@@ -1,6 +1,6 @@
 ## 概述
 
-ROS2 Data Exporter 是一个功能强大的 ROS 2 (Humble Hawksbill) C++ 包，旨在将 ROS 2 bag 文件（rosbag2）导出为多种格式，包括图像、点云数据（PCD）文件、IMU 数据和 GPS 数据。该工具便于从 bag 文件中提取和转换数据，以便在 ROS 生态系统外部进行分析、可视化和处理。新增了对MarkerArray类数据的处理。
+ROS2 Data Exporter 是一个功能强大的 ROS 2 (Humble Hawksbill) C++ 包，旨在将 ROS 2 bag 文件（rosbag2）导出为多种格式，包括图像、点云数据（PCD）文件、IMU 数据和 GPS 数据。该工具便于从 bag 文件中提取和转换数据，以便在 ROS 生态系统外部进行分析、可视化和处理。新增了对MarkerArray类数据的处理，原项目在https://github.com/Geekgineer/ros2_bag_exporter
 
 ### 特性
 

@@ -1,0 +1,64 @@
+# Configuration for processing ROS2 bag files
+# This file specifies the paths, storage format, and topics to extract from the ROS bag.
+
+# Path to the input ROS2 bag file
+bag_path: "/home/nvidia/rosbags/three_sensor/rosbag2_2025_12_15-18_45_26/rosbag2_2025_12_15-18_45_26_0.db3"
+
+# Directory where the exported data will be saved
+output_dir: "/home/nvidia/rosbags/three_sensor/rosbag2_2025_12_15-18_45_26/output"
+
+# Storage format for the exported data. Options are "sqlite3" or "mcap"
+storage_id: "sqlite3"
+
+# List of topics to extract from the ROS2 bag
+topics:
+  # Configuration for MarkerArray topic (e.g., radar markers)
+  - name: "/synced/radar_markers"   # Name of the topic to extract
+    type: "MarkerArray"              # Data type of the topic
+    sample_interval: 1               # Write every message (set to higher value to skip messages)
+
+  # Configuration for the point cloud topic
+  - name: "/synced/lidar_top"
+    type: "PointCloud2"
+    sample_interval: 1
+    save_mode: "auto"
+
+  # Configuration for the RGB image topic
+  - name: "/synced/image1"
+    type: "Image"
+    encoding: "rgb8"
+    sample_interval: 1
+    
+  # # Configuration for the RGB image topic
+  # - name: "/synced/image1"    # Name of the topic to extract
+  #   type: "Image"               # Data type of the topic
+  #   encoding: "rgb8"            # Encoding format for the image
+  #   sample_interval: 1          # Write one sample every 5 messages
+    
+  # # Configuration for the RGB image topic
+  # - name: "/synced/image2"    # Name of the topic to extract
+  #   type: "Image"               # Data type of the topic
+  #   encoding: "rgb8"            # Encoding format for the image
+  #   sample_interval: 1          # Write one sample every 5 messages
+    
+  # # Configuration for the RGB image topic
+  # - name: "/synced/image3"    # Name of the topic to extract
+  #   type: "Image"               # Data type of the topic
+  #   encoding: "rgb8"            # Encoding format for the image
+  #   sample_interval: 1          # Write one sample every 5 messages
+    
+  # # Configuration for the RGB image topic
+  # - name: "/synced/image4"    # Name of the topic to extract
+  #   type: "Image"               # Data type of the topic
+  #   encoding: "rgb8"            # Encoding format for the image
+  #   sample_interval: 1          # Write one sample every 5 messages
+
+  # # Configuration for the RGB image topic
+  # - name: "/synced/image5"    # Name of the topic to extract
+  #   type: "Image"               # Data type of the topic
+  #   encoding: "rgb8"            # Encoding format for the image
+  #   sample_interval: 1          # Write one sample every 5 messages
+
+
+
+
